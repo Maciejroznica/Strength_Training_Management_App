@@ -10,7 +10,7 @@ public abstract class Cwiczenie implements Serializable {
     protected int zalecanePowtorzenia;
     protected float ciezar;
     public abstract String zwrocSzczegoly();
-    public abstract float obliczTonaz();
+
 
     public Cwiczenie(String nazwa, String opis, String targetMiesni,int poziomTrudnosci, int zalecaneSerie, int zalecanePowtorzenia, float ciezar ){
         this.nazwa = nazwa;
